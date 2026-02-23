@@ -1,0 +1,5 @@
+{
+  "name": "HTML to Video Converter",
+  "description": "Convert HTML files into MP4 or GIF using Puppeteer and FFmpeg",
+  "requestFramePermissions": []
+}
